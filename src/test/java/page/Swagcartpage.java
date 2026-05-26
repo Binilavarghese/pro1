@@ -37,7 +37,7 @@ public class Swagcartpage {
 	public void verify()
 	{
 		 Assert.assertEquals(remove.getText(),"Remove");
-		Assert.assertEquals(title.getText(),"Your cart");
+		Assert.assertEquals(title.getText(),"Your Cart");
 		Assert.assertTrue(continuebtn.isDisplayed(), "continue is not display");
 	}
 	public void check()

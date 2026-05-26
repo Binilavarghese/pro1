@@ -14,6 +14,7 @@ public class Swagcheckoutest extends Saucdbaseclass {
 	public void checkout()
 	{
 		test=extent.createTest("SauceDemo=checkout");
+		//checkout.checkOut();
 		checkout.info();
 		checkout.finish();
 	}

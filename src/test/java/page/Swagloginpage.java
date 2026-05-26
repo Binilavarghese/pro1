@@ -26,14 +26,15 @@ public class Swagloginpage {
 	
 	public void verifyTitle(String expectedTitle)
 	{
-		if(driver.getTitle().equalsIgnoreCase(expectedTitle));
+		if(driver.getTitle().equalsIgnoreCase(expectedTitle))
 		{
 	System.out.println("Title is"+driver.getTitle());
 		}
-		 
-		{
-			System.out.println("Invalid Title");
-		}
+		 else
+		    {
+		        System.out.println("Invalid Title");
+		    }
+		
 	}
 	public void setValues(String uname, String pswd)
 	{
@@ -44,12 +45,11 @@ public class Swagloginpage {
 		
 	}
 	
-	public void loginclick()
-	{
-		login.click();
-		Reporter.log("login successfull");
-	}
-
+	  public void loginclick()
+	    {
+	        login.click();
+	        Reporter.log("Login successful");
+	    }
 	
 
 	

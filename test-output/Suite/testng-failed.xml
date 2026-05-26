@@ -3,29 +3,6 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="baseclass.Saucdbaseclass">
-        <methods>
-          <include name="teardown"/>
-        </methods>
-      </class> <!-- baseclass.Saucdbaseclass -->
-      <class name="test.Swaghometest">
-        <methods>
-          <include name="browserclose"/>
-          <include name="setUp"/>
-          <include name="product"/>
-          <include name="teardown"/>
-          <include name="beforemthd"/>
-        </methods>
-      </class> <!-- test.Swaghometest -->
-      <class name="test.Swagcartest">
-        <methods>
-          <include name="browserclose"/>
-          <include name="setUp"/>
-          <include name="cart"/>
-          <include name="teardown"/>
-          <include name="beforemthd"/>
-        </methods>
-      </class> <!-- test.Swagcartest -->
       <class name="test.Swagcheckoutest">
         <methods>
           <include name="browserclose"/>

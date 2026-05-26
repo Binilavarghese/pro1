@@ -36,6 +36,7 @@ public class Swaghomepage {
 	public void verify(String expTitle)
 	{
 		Assert.assertEquals(expTitle,Title.getText());
+		System.out.println("Title is:" + Title.getText());
 	}
 	public void linkcount()
 	{
@@ -59,8 +60,9 @@ public class Swaghomepage {
 		cart.click();
 		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(10));
 		wait.until(ExpectedConditions.urlContains("cart"));
-		String expurl="https:/www.saucedemo.com/cart.html";
+		String expurl="https://www.saucedemo.com/cart.html";
 		String acturl=driver.getCurrentUrl();
 		Assert.assertEquals(expurl, acturl);
 	}
+
 }

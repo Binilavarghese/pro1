@@ -27,6 +27,9 @@ public class Swagcheckoupage {
 	@FindBy(id="finish")
 	WebElement finish;
 	
+	@FindBy(id="checkout")
+	WebElement checkout;
+	
 	@FindBy(xpath="//span[@class='title']")
 	WebElement title;
 	
@@ -42,12 +45,16 @@ public class Swagcheckoupage {
 		postalcode.sendKeys("23134");
 		continueBtn.click();
 		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(10));
-		wait.until(ExpectedConditions.urlContains("check out-step-two"));
+		wait.until(ExpectedConditions.urlContains("checkout-step-two"));
 	}
+	/*public void checkOut()
+	{
+		checkout.click();
+	}*/
 	public void finish()
 	{
 		finish.click();
 		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(10));
-		wait.until(ExpectedConditions.textToBePresentInElement(title, "checkout: complete"));
+		wait.until(ExpectedConditions.textToBePresentInElement(title, "Checkout: Complete!"));
 	}
 }

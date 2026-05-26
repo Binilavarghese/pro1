@@ -3,15 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="test.Swagcartest">
+      <class name="test.Swaghometest">
         <methods>
           <include name="browserclose"/>
           <include name="setUp"/>
-          <include name="cart"/>
+          <include name="product"/>
           <include name="teardown"/>
           <include name="beforemthd"/>
         </methods>
-      </class> <!-- test.Swagcartest -->
+      </class> <!-- test.Swaghometest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
